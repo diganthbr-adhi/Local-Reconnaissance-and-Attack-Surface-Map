@@ -1,0 +1,6 @@
+{
+  "name": "LabScope",
+  "description": "Isolated lab reconnaissance workbook for verifying target scope, sanitizing command logs, cataloging services, and mapping attack surfaces to risk hypotheses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
